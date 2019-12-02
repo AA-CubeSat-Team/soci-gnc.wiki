@@ -19,7 +19,7 @@ time = struct;
 time.y_epoch = 2000 + simParams.orbit_tle(1);
 
 % ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-% OFFSETS FOR TIME FRAME CHANGLE
+% OFFSETS FOR TIME FRAME CHANGE
 % ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 time.DUT1 = -0.0361535; %UTC -> UT1 Offset
 time.TAI_offset = 37; %UTC -> TAI offset
