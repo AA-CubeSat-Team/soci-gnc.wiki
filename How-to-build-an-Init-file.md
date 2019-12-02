@@ -33,5 +33,4 @@ time.epoch_utc_s = ...
 time.res = 1e-6;
 
 simParams.time = time;
-clear time
-```ruby
+clear time;
