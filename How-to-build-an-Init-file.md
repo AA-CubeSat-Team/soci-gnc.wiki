@@ -34,3 +34,6 @@ time.res = 1e-6;
 
 simParams.time = time;
 clear time;
+```
+
+This init file should then be run by include/init_params.m and should be properly commented (tell us what you are initializing!)
