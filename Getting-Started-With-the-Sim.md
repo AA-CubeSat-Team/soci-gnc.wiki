@@ -1,35 +1,38 @@
 # Where is the most current version
-The most current version is typically in the branch dev_dev. Although the most current stable version will be in "dev". So if you have just cloned the repository try out dev_dev to see if things are working and if not go back to dev.
+The current version of the flight software that is being worked on is always on the `dev` branch. Periodically, at major milestones, we will push to Master branch. Eventually, Master is what will be used on the spacecraft.
 
-# Our Folder Structure and How it works
-The folder structure looks like this
-soci-gnc
-   >Include
-   >Lib
-   >Src
-   >Test
+# Folder Structure 
+The top-level folder structure looks like this:
+- soci-gnc
+  - Include
+  - Lib
+  - Src
+  - Test
+  - Build
 
-**Src** contains the main simulink file as well as sim_init.m. In order to do anything first make sure you are inside the Src folder and run sim_init.m. 
+## Source Files (Src)
+The **Src** folder contains the main Simulink file as well as its init file, called `Sim_init.m`. Your first step when you want to work on things should always be to run `Sim_init.m` with your current Matlab directory set to `Src`. This will set your paths properly. It will also open the main Simulink model file and initialize everything. I suggest not changing your Matlab directory afterwards.
 
-The **Lib** folder contains all of our simulink libraries along with their corresponding init files. All libraries require an init file to set up their specific set of variables or constants.
+## Library Files (Lib)
+The **Lib** folder contains all of our Simulink libraries and their corresponding init files. All libraries require an init file to set up their specific set of variables or constants -- see the `Home` page on this wiki for details on that. The sub-folder structure here should be reasonably self-explanatory; things are organized based on the high-level breakdown of the simulation (sensor libraries are all in one folder, flight software libraries are in another, etc.).
 
-The **Test** folder contains all of our testing scripts and simulink unit tests.
+## Test Files (Test)
+The **Test** folder contains all of our testing scripts and Simulink unit tests. As best as possible, I want the sub-folder structure to mirror what's in `Lib`. This is just so we can easily find the test that corresponds to a particular library.
 
-The **Include** folder is probably a little harder to understand but will eventually make sense. For now just htink of it as the scripts that trigger the initialization of all of our libraries. In addition it contains scripts that set up all of our data types.
+## Files to be Included (Include) 
+The **Include** folder contains files that help define things like bus signals, simulation configuration, two-line element sets, and more. These are auxiliary files that help setup the simulation but are not Simulink libraries themselves. This folder also contains some data files, for example, the coefficients that define the magnetic field model used onboard the spacecraft are stored in `WMM.mat`. 
 
+## Build
+This is a folder that exists to help us keep the autocoding process from cluttering up the rest of the folders. Simulink will generate some cached files automatically as you work. They're annoying. So we stuff them in the `Build` folder so that they don't linger all over the place. **Everyone will need to do the following:**
+1. go to `Simulink Preferences -> General`
+2. set your `Simulation cache folder` to `ROOT/soci-gnc/Build/cache/`
+3. set your `Code generation folder` to `ROOT/soci-gnc/Build/`
+where `ROOT` is the path of the `soci-gnc` repository relative to your home directory (for me, `ROOT` is `/Users/Taylor/SOCI`). 
 
-# How to run the main sim
-Provided that there is nothing horribly wrong inside the main sim getting it to run is fairly straight forward. The steps are the following:
-
-1. make sure you are inside the Src folder
-2. Run sim_init.m
-3. Should you get no errors open up mainSim.slx inside Src
-4. Run the simulink file.
-
-# How our variables work.
-You may notice after running sim init there are a few variables in the workspace. Chiefly you should see the two structs:
-
-1. simParams
-2. fswParams
-
-simParams is a large struct containing all of the variables and constants necessary to run the sim. For example the vehicle weight is stored in "simParams.scParams.m_2u". Likewise the fswParams contains all of the variables and constants necessary to run flight software. These two variable are populated when you run sim_init triggering the "include" director to run the "init_params.m" script. Init_params just runs all of those library init files I talked about earlier. In addition sim_init sets up all of your folder paths so that simulink can find all the libraries it needs. 
+# Running the Main Sim
+The steps to run the simulation are the following:
+1. make sure your current Matlab directory is the `Src` folder
+2. Run the `Sim_init.m` script
+3. As long as you get no errors, the simulation model file `mainSim.slx` should be opened automatically
+4. Run the Simulink model.
+5. To check on various signals, use the Simulation Data Inspector tool. Most signals of importance are being recorded and are available for ex post facto or real-time viewing. I don't particularly love this tool, but it's what exists.
