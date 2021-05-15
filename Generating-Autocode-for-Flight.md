@@ -19,7 +19,7 @@ You will need to include some custom header and source files to build the autoco
 Under `Additional build information -> Include directories` put the following folder reference
 > <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/include
 
-[ScreenShot]
+![autocode_include](https://github.com/AA-CubeSat-Team/soci-gnc/blob/dev/Lib/FSW/soar/doc/figs/autocode_include.png)
 
 ### Custom Source Files
 Under `Additional build information -> Source files` put the following lines
@@ -75,7 +75,7 @@ Under `Additional build information -> Source files` put the following lines
 
 > <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/wright_omega.c
 
-[ScreenShot]
+![autocode_source](https://github.com/AA-CubeSat-Team/soci-gnc/blob/dev/Lib/FSW/soar/doc/figs/autocode_source.png)
 
 ## Code Placement
 * Set the `Data definition` to be `Data defined in a single separate source file`
