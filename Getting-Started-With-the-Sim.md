@@ -35,8 +35,7 @@ You need to set the solver settings so that things run in `Fixed Step` mode. Ope
 2. Set `Solver` to `auto (Automatic solver selection)`
 3. Set the `Fixed-step size (fundamental sample time)` to be `simParams.sample_time_s`. 
 
-[ScreenShot] 
-
+![opts_solver_settings](https://github.com/AA-CubeSat-Team/soci-gnc/blob/dev/Build/wiki_figs/opts_solver_settings.png)
 
 # Running the Main Sim
 The steps to run the simulation are the following:
