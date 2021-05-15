@@ -29,6 +29,15 @@ This is a folder that exists to help us keep the autocoding process from clutter
 3. set your `Code generation folder` to `ROOT/soci-gnc/Build/`
 where `ROOT` is the path of the `soci-gnc` repository relative to your home directory (for me, `ROOT` is `/Users/Taylor/SOCI`). 
 
+# Simulink Configuration
+You need to set the solver settings so that things run in `Fixed Step` mode. Open up the Simulink Preferences window. Under `Solver`, make sure the following options are selected:
+1. Set `Type` to `Fixed-step`. 
+2. Set `Solver` to `auto (Automatic solver selection)`
+3. Set the `Fixed-step size (fundamental sample time)` to be `simParams.sample_time_s`. 
+
+[ScreenShot] 
+
+
 # Running the Main Sim
 The steps to run the simulation are the following:
 1. make sure your current Matlab directory is the `Src` folder
