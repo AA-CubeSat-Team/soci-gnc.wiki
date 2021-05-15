@@ -23,32 +23,57 @@ Under `Additional build information -> Include directories` put the following fo
 
 ### Custom Source Files
 Under `Additional build information -> Source files` put the following lines
-`<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_1.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_2.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_aat.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_control.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_defaults.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_dump.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_global.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_info.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_order.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_post_tree.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_postorder.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_preprocess.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_valid.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/cone.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/ctrlc.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/ecos.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/equil.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/kkt.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/ldl.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/matlab_main.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/preproc.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/runecos.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/spla.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/splamm.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/timer.c
-<absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/wright_omega.c`
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_1.c 
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_2.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_aat.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_control.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_defaults.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_dump.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_global.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_info.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_order.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_post_tree.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_postorder.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_preprocess.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/amd_valid.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/cone.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/ctrlc.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/ecos.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/equil.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/kkt.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/ldl.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/matlab_main.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/preproc.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/runecos.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/spla.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/splamm.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/timer.c
+
+> <absolute_path_to_repo>/soci-gnc/Lib/FSW/soar/include/ecos/src/wright_omega.c
 
 [ScreenShot]
 
