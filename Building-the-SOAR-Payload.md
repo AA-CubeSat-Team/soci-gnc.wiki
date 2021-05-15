@@ -5,9 +5,10 @@ You'll need to build the SOAR payload before running the main sim and before gen
   * You should see the final lines read:
   > MEX completed successfully.
 
-  > ### Finish Compiling sfun_ecos
+  > \#\#\# Finish Compiling sfun_ecos
 
-  > ### Exit
+  > \#\#\# Exit
+
 It is okay (and expected) to have 1 warning generated, with the following message: ` warning: implicit declaration of function 'callecos' is invalid in C99 [-Wimplicit-function-declaration]`. You can ignore this.
 
 That's it! You can now run any of the SOAR unit tests in the `Lib/FSW/soar/test` folder. You can also run the main sim and generate autocode.
